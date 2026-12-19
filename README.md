@@ -1,66 +1,104 @@
 
-<h1 align="center">Hi, I'm Ibrahim Nura 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Founder & CEO of UniVerse | Software Engineer
-</h3>
+# Ibrahim Nura 👋
 
-<p align="center">
-  Building innovative Android applications,
-  digital platforms and technology solutions.
-</p>
+### Founder & CEO of [UniVerse](https://universeapp.online)
 
-<p align="center">
-  <a href="https://universeapp.online">
-    <img src="https://img.shields.io/badge/UniVerse-Visit%20Website-2ECC71?style=for-the-badge" />
-  </a>
-</p>
+**Android Developer | Java | Firebase**
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/inhamshg?label=Followers&style=for-the-badge" />
-</p>
+Building technology that solves real-world problems.
+
+[![Website](https://img.shields.io/badge/UniVerse-2ECC71?style=for-the-badge&logo=googlechrome&logoColor=white)](https://universeapp.online)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/inhamshg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/inhamshg)
+
+</div>
 
 ---
 
-<h2 align="center">Tech Stack</h2>
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-</p>
+I'm Ibrahim Nura, a software developer and technology entrepreneur from Nigeria.
+
+- Founder & CEO of UniVerse.
+- Android application developer using Java.
+- Experienced in building applications with Firebase.
+- Passionate about technology, innovation and problem-solving.
+- Focused on building practical digital solutions.
+
+
+## 🛠️ Technologies & Tools
+
+<div align="center">
+
+### 💻 Programming Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 📱 Mobile Development
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### 🌐 Web Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### ⚙️ Backend & Database
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### 🔧 Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
 
 ---
 
-<h2 align="center">Featured Project</h2>
+## 🚀 Featured Projects
 
-<h3 align="center">UniVerse — Digital Campus Platform</h3>
+### 🌍 UniVerse — Digital Campus Platform
 
-<p align="center">
-  Building a digital platform to help higher institutions
-  manage essential campus activities.
-</p>
+A platform designed to help higher education institutions manage essential campus activities and provide digital services to students and staff.
 
-<p align="center">
-  <a href="https://universeapp.online">
-    Visit UniVerse
-  </a>
-</p>
+- Website: https://universeapp.online
+- Android App: [Google Play](https://play.google.com/store/apps/details?id=com.campus.universeapp)
+
+### 📱 My Tailour App
+
+An Android application project built with Java and Firebase.
 
 ---
 
-<h2 align="center">Connect With Me</h2>
+## 📊 GitHub Statistics
 
-<p align="center">
-  <a href="https://github.com/inhamshg">
-    GitHub
-  </a> |
-  <a href="https://universeapp.online">
-    UniVerse
-  </a> |
-  <a href="https://linkedin.com/in/inhamshg">
-    LinkedIn
-  </a>
-</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=inhamshg&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=inhamshg&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/inhamshg)
+
+[![Website](https://img.shields.io/badge/UniVerse-Visit%20Website-2ECC71?style=for-the-badge)](https://universeapp.online)
+
+**Building today. Innovating for tomorrow.**
+
+</div>
